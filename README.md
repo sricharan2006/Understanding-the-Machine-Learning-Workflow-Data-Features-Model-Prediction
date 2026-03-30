@@ -71,7 +71,6 @@ Monitoring
 - Monitor performance  
 - Retrain model with new data  
 
----
 
 ## Final Insight
 
